@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+db.php
+database.sql
+*.sql
+*.log
+password-test.php
+start.bat
+config.local.php
+.vscode/
