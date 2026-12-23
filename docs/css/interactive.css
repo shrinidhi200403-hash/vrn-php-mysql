@@ -1,0 +1,358 @@
+
+/* VRN ENGINEERING - INTERACTIVE DESIGN */
+
+:root {
+  --steel-blue: #0b344b;
+  --deep-blue: #082333;
+  --silver: #e5e9ed;
+  --accent: #3985a7;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+/* PROFESSIONAL NAVBAR */
+
+.website .header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80px;
+  padding: 12px 7%;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #e5e9ed;
+  transition: box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+  box-shadow: 0 8px 30px rgba(8, 35, 51, 0.09);
+}
+
+.header .logo {
+  width: 210px;
+  height: auto;
+  object-fit: contain;
+}
+
+.header .navigation {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.navigation a {
+  position: relative;
+  color: var(--steel-blue);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navigation a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+
+.navigation a:hover::after,
+.navigation a.active::after {
+  width: 100%;
+}
+
+.navigation a:hover {
+  color: var(--accent);
+}
+
+.header .menu-toggle {
+  display: none;
+}
+
+/* INDUSTRIAL HERO SECTION */
+
+.website .hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    #ffffff 0%,
+    #f4f7f9 55%,
+    #dce5eb 100%
+  );
+  padding: 80px 7%;
+  min-height: 600px;
+}
+
+.hero .hero-container {
+  max-width: 1450px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.hero .hero-content {
+  position: relative;
+  z-index: 2;
+  animation: heroEntrance 0.8s ease both;
+}
+
+.hero .hero-label {
+  color: #47758d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.hero .hero-content h1 {
+  font-size: clamp(40px, 4.5vw, 72px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: var(--deep-blue);
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.hero .highlight {
+  display: block;
+  color: #47758d;
+}
+
+.hero .hero-content p {
+  max-width: 500px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #526775;
+  margin-bottom: 32px;
+}
+
+.hero .explore-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 16px 28px;
+  background: var(--steel-blue);
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.hero .explore-button:hover {
+  background: #205d79;
+  transform: translateY(-3px);
+}
+
+/* HERO IMAGE */
+
+.hero .hero-visual {
+  position: relative;
+  perspective: 1200px;
+  animation: heroEntrance 1s ease both;
+}
+
+.hero .image-accent {
+  display: none;
+}
+
+.hero .image-frame {
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  border: 1px solid #b8c7d1;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #ffffff, #bfcbd4);
+  box-shadow: 0 24px 60px rgba(8, 35, 51, 0.16);
+  transition: transform 0.25s ease-out;
+  transform-style: preserve-3d;
+  clip-path: none;
+}
+
+.hero .image-mask {
+  width: 100%;
+  height: 430px;
+  border-radius: 6px;
+  overflow: hidden;
+  clip-path: none;
+}
+
+.hero .image-mask img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.hero .image-frame:hover img {
+  transform: scale(1.035);
+}
+
+/* FEATURES */
+
+.website .features-section {
+  padding: 40px 7%;
+  background: white;
+  border-bottom: 1px solid #e5e9ed;
+}
+
+.features-section .features-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1450px;
+  margin: auto;
+}
+
+.features-section .feature-item {
+  padding: 24px 20px;
+  background: #f8fafb;
+  border: 1px solid #e4eaee;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(8, 35, 51, 0.08);
+}
+
+.feature-item .feature-icon {
+  color: var(--steel-blue);
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.feature-item h3 {
+  color: var(--deep-blue);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.feature-item p {
+  color: #607480;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* SCROLL REVEAL */
+
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-ready.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes heroEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+  .hero .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .website .hero {
+    padding: 50px 6%;
+  }
+
+  .features-section .features-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 25px;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+    box-shadow: 0 15px 25px #00000010;
+  }
+
+  .header .navigation.open {
+    display: flex;
+  }
+
+  .header .menu-toggle {
+    display: block;
+    border: 0;
+    background: transparent;
+    color: var(--steel-blue);
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .header .logo {
+    width: 175px;
+  }
+
+  .hero .image-mask {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .features-section .features-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero .image-mask {
+    height: 250px;
+  }
+
+  .hero .hero-content h1 {
+    font-size: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-ready {
+    opacity: 1;
+    transform: none;
+  }
+}

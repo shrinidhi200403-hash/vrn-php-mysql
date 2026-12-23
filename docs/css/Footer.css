@@ -1,0 +1,483 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+/* =====================================
+   PREMIUM INDUSTRIAL FOOTER
+===================================== */
+
+.vrn-footer {
+  width: 100%;
+  position: relative;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+
+  color: #10243a;
+
+  border-top: 3px solid #1769a5;
+
+  box-sizing: border-box;
+}
+
+.vrn-footer * {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   METALLIC BLUE BACKGROUND
+===================================== */
+
+.vrn-footer-main {
+  position: relative;
+
+  background: linear-gradient(
+    125deg,
+    #f7faff 0%,
+    #eaf2fb 45%,
+    #dceaf7 100%
+  );
+
+  overflow: hidden;
+
+  isolation: isolate;
+}
+
+/* =====================================
+   CURVED BACKGROUND WAVE
+===================================== */
+
+.vrn-footer-wave {
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 150px;
+
+  z-index: -1;
+
+  opacity: 0.8;
+
+  pointer-events: none;
+}
+
+.vrn-footer-wave svg {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+}
+
+/* =====================================
+   FOUR COLUMN LAYOUT
+===================================== */
+
+.vrn-footer-container {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    1.4fr
+    0.8fr
+    1fr
+    1.4fr;
+
+  align-items: start;
+
+  gap: 35px;
+
+  width: 100%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  padding: 42px 4% 65px;
+}
+
+/* =====================================
+   COMPANY BRAND
+===================================== */
+
+.vrn-footer-brand {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  min-width: 0;
+}
+
+/* =====================================
+   LOGO WITHOUT WHITE BOX
+===================================== */
+
+.vrn-footer-logo {
+  display: block;
+
+  width: 250px;
+  max-width: 100%;
+  height: 85px;
+
+  object-fit: contain;
+  object-position: left center;
+
+  margin: 0 0 18px;
+  padding: 0;
+
+  background: transparent !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+
+  mix-blend-mode: multiply;
+}
+
+/* =====================================
+   COMPANY TAGLINE
+===================================== */
+
+.vrn-footer-tagline {
+  margin: 0 0 13px;
+
+  color: #09274b;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  line-height: 1.8;
+}
+
+/* =====================================
+   COMPANY DESCRIPTION
+===================================== */
+
+.vrn-footer-description {
+  max-width: 360px;
+
+  margin: 0;
+
+  color: #46586d;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.9;
+}
+
+/* =====================================
+   FOOTER COLUMN HEADINGS
+===================================== */
+
+.vrn-footer-column {
+  min-width: 0;
+}
+
+.vrn-footer-column h3 {
+  margin: 0 0 13px;
+
+  color: #071e40;
+
+  font-size: 18px;
+  font-weight: 800;
+
+  line-height: 1.5;
+
+  letter-spacing: -0.4px;
+}
+
+/* =====================================
+   STEEL BLUE UNDERLINE
+===================================== */
+
+.vrn-footer-line {
+  width: 42px;
+  height: 3px;
+
+  margin-bottom: 23px;
+
+  background: linear-gradient(
+    90deg,
+    #07366e,
+    #168bd0
+  );
+
+  border-radius: 3px;
+}
+
+/* =====================================
+   QUICK LINKS AND PRODUCTS
+===================================== */
+
+.vrn-footer-column ul {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.vrn-footer-column li {
+  margin: 0;
+  padding: 0;
+}
+
+.vrn-footer-column li a {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #46586d;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.7;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.vrn-footer-column li a svg {
+  flex-shrink: 0;
+
+  color: #126cb1;
+}
+
+.vrn-footer-column li a:hover {
+  color: #07366e;
+
+  transform: translateX(5px);
+}
+
+/* =====================================
+   CONTACT INFORMATION
+===================================== */
+
+.vrn-footer-contact {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.vrn-footer-contact-item {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 13px;
+
+  color: #46586d;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.9;
+
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.vrn-footer-contact-item svg {
+  flex-shrink: 0;
+
+  margin-top: 3px;
+
+  color: #126cb1;
+}
+
+.vrn-footer-contact-item span {
+  min-width: 0;
+
+  overflow-wrap: anywhere;
+}
+
+a.vrn-footer-contact-item:hover {
+  color: #07366e;
+}
+
+/* =====================================
+   COPYRIGHT NAVY BLUE SECTION
+===================================== */
+
+.vrn-footer-bottom {
+  position: relative;
+
+  width: 100%;
+
+  padding: 18px 20px;
+
+  background: linear-gradient(
+    90deg,
+    #041a3b,
+    #0b315e,
+    #041a3b
+  );
+
+  text-align: center;
+}
+
+.vrn-footer-bottom p {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  letter-spacing: 0.3px;
+
+  line-height: 1.8;
+}
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
+
+.vrn-footer a:focus-visible {
+  outline: 2px solid #126cb1;
+
+  outline-offset: 4px;
+
+  border-radius: 3px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1050px) {
+
+  .vrn-footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 35px 45px;
+
+    padding: 35px 5% 55px;
+  }
+
+  .vrn-footer-logo {
+    width: 225px;
+    height: 75px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+  .vrn-footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 28px 18px;
+
+    padding: 28px 20px 45px;
+  }
+
+  .vrn-footer-brand {
+    grid-column: 1 / -1;
+
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid #cadbea;
+  }
+
+  .vrn-footer-logo {
+    width: 210px;
+    height: 70px;
+
+    margin-bottom: 12px;
+  }
+
+  .vrn-footer-tagline {
+    font-size: 12px;
+  }
+
+  .vrn-footer-description {
+    max-width: 100%;
+
+    font-size: 12px;
+  }
+
+  .vrn-footer-column h3 {
+    font-size: 15px;
+  }
+
+  .vrn-footer-line {
+    width: 32px;
+
+    margin-bottom: 16px;
+  }
+
+  .vrn-footer-column ul {
+    gap: 11px;
+  }
+
+  .vrn-footer-column li a {
+    font-size: 12px;
+
+    gap: 5px;
+  }
+
+  .vrn-footer-column li a svg {
+    width: 14px;
+  }
+
+  .vrn-footer-column:last-child {
+    grid-column: 1 / -1;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #cadbea;
+  }
+
+  .vrn-footer-contact {
+    gap: 14px;
+  }
+
+  .vrn-footer-contact-item {
+    font-size: 12px;
+  }
+
+  .vrn-footer-wave {
+    height: 100px;
+  }
+
+  .vrn-footer-bottom {
+    padding: 15px;
+  }
+
+  .vrn-footer-bottom p {
+    font-size: 11px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .vrn-footer a {
+    transition: none;
+  }
+
+  .vrn-footer-column li a:hover {
+    transform: none;
+  }
+}

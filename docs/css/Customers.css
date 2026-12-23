@@ -1,0 +1,577 @@
+/* ======================================
+   CUSTOMERS SECTION
+====================================== */
+
+#customers.customers-section {
+  position: relative;
+  width: 100%;
+  padding: 85px 0 65px;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background-color: #071923;
+
+  background-image:
+    linear-gradient(
+      rgba(5, 20, 30, 0.84),
+      rgba(5, 20, 30, 0.90)
+    ),
+    url("../assets/cnc-machine.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.customers-section * {
+  box-sizing: border-box;
+}
+
+.customers-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.customers-container {
+  position: relative;
+  z-index: 2;
+  width: 94%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* ======================================
+   HEADING
+====================================== */
+
+.customers-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.customers-heading h2 {
+  margin: 0;
+  font-size: clamp(32px, 4.5vw, 65px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  color: #ffffff;
+}
+
+.customers-heading h2 span {
+  background: linear-gradient(
+    110deg,
+    #ffffff,
+    #aec8da,
+    #7799b2
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.customers-heading-line {
+  width: 85px;
+  height: 4px;
+  margin: 24px auto;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #a9cce4,
+    transparent
+  );
+
+  border-radius: 20px;
+}
+
+.customers-heading p {
+  margin: 0;
+  color: #cbdbe7;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* ======================================
+   STATIC FOUR CARD LAYOUT
+====================================== */
+
+.customers-section .customers-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 24px;
+  width: 100%;
+
+  align-items: stretch;
+
+  overflow: visible;
+  animation: none;
+  transform: none;
+}
+
+/* ======================================
+   WHITE METALLIC CUSTOMER CARD
+====================================== */
+
+.customers-section .customer-card {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 390px;
+
+  margin: 0;
+  padding: 26px 20px;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f8fafc 55%,
+    #e5edf5 100%
+  );
+
+  border: 1.5px solid #b8cddd;
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.20),
+    inset 0 1px 3px rgba(255, 255, 255, 0.95);
+
+  overflow: hidden;
+
+  animation: none;
+  transform: none;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ======================================
+   BLUE GLOW HOVER
+====================================== */
+
+.customers-section .customer-card:hover {
+  border-color: #65baff;
+
+  box-shadow:
+    0 0 10px rgba(73, 177, 255, 0.65),
+    0 0 25px rgba(73, 177, 255, 0.25),
+    0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Metallic Corner Design */
+
+.customer-card::after {
+  content: "";
+
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  width: 85px;
+  height: 85px;
+
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    rgba(76, 163, 225, 0.08) 50%,
+    rgba(76, 163, 225, 0.25) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* ======================================
+   LOGO CONTAINER
+====================================== */
+
+.customers-section .customer-logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 155px;
+  min-height: 155px;
+
+  padding: 10px;
+  margin: 0 0 10px;
+
+  background: transparent;
+
+  border: none;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* ======================================
+   LOGO BACKGROUND BLENDING
+====================================== */
+
+.customers-section .customer-logo-box img,
+.customers-section img.customer-logo {
+  display: block;
+
+  width: 100% !important;
+  max-width: 245px !important;
+
+  height: 135px !important;
+  max-height: 135px !important;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  margin: 0 auto;
+  padding: 0;
+
+  background: transparent !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  /* White background blends with card */
+
+  mix-blend-mode: multiply;
+
+  transition: transform 0.3s ease;
+}
+
+.customer-card:hover .customer-logo {
+  transform: scale(1.04);
+}
+
+/* ======================================
+   DIVIDER
+====================================== */
+
+.customer-divider {
+  width: 95%;
+  height: 1px;
+  flex-shrink: 0;
+
+  margin: 12px auto 22px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #91b1c9,
+    transparent
+  );
+}
+
+/* ======================================
+   CUSTOMER DESCRIPTION
+====================================== */
+
+.customers-section .customer-description {
+  position: relative;
+
+  flex: 1;
+  width: 100%;
+
+  margin: 0 0 25px;
+
+  color: #172e42;
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.85;
+
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+/* ======================================
+   LOCATION BADGE
+====================================== */
+
+.customers-section .customer-location {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  width: 100%;
+  padding: 13px 10px;
+  margin-top: auto;
+
+  background: linear-gradient(
+    110deg,
+    #e2f0fc,
+    #cce5f8
+  );
+
+  border: 1px solid rgba(109, 166, 210, 0.15);
+  border-radius: 30px;
+
+  color: #145386;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+
+  text-transform: uppercase;
+}
+
+.customer-location svg {
+  width: 18px;
+  height: 18px;
+
+  color: #1976ba;
+  flex-shrink: 0;
+}
+
+/* ======================================
+   METALLIC SHINE - HOVER ONLY
+====================================== */
+
+.customer-shine {
+  position: absolute;
+  z-index: 4;
+
+  top: 0;
+  left: -120%;
+
+  width: 65%;
+  height: 100%;
+
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+
+  pointer-events: none;
+  animation: none;
+}
+
+.customer-card:hover .customer-shine {
+  left: 150%;
+  transition: left 0.8s ease;
+}
+
+/* ======================================
+   REMOVE OLD CAROUSEL BUTTONS
+====================================== */
+
+.customers-section .scroll-btn,
+.customers-section .scroll-button,
+.customers-section .customer-arrow,
+.customers-section .carousel-arrow,
+.customers-section .carousel-dots,
+.customers-section .pause-button {
+  display: none !important;
+}
+
+/* ======================================
+   BOTTOM FEATURES
+====================================== */
+
+.customers-features {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 20px;
+
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 55px auto 0;
+}
+
+.customer-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px 12px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(180, 210, 230, 0.18);
+  border-radius: 14px;
+
+  color: #bcd8ea;
+
+  text-align: center;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.customer-feature svg {
+  width: 30px;
+  height: 30px;
+}
+
+.customer-feature h4 {
+  margin: 14px 0 0;
+
+  color: #e3edf5;
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.customer-feature:hover {
+  background: rgba(93, 160, 210, 0.12);
+  border-color: #729fbd;
+
+  box-shadow:
+    0 0 15px rgba(93, 160, 210, 0.15);
+}
+
+/* ======================================
+   LAPTOP RESPONSIVE
+====================================== */
+
+@media (max-width: 1250px) {
+  .customers-section .customers-grid {
+    gap: 18px;
+  }
+
+  .customers-section .customer-card {
+    padding: 22px 16px;
+  }
+
+  .customers-section .customer-description {
+    font-size: 14px;
+  }
+}
+
+/* ======================================
+   TABLET RESPONSIVE
+====================================== */
+
+@media (max-width: 1000px) {
+  .customers-section .customers-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+  }
+
+  .customers-section .customer-card {
+    min-height: 360px;
+  }
+
+  .customers-features {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ======================================
+   MOBILE RESPONSIVE
+====================================== */
+
+@media (max-width: 600px) {
+  #customers.customers-section {
+    padding: 60px 0 40px;
+  }
+
+  .customers-container {
+    width: 90%;
+  }
+
+  .customers-heading {
+    margin-bottom: 35px;
+  }
+
+  .customers-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .customers-heading p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .customers-section .customers-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .customers-section .customer-card {
+    min-height: 340px;
+    padding: 24px;
+  }
+
+  .customers-section .customer-logo-box {
+    height: 140px;
+    min-height: 140px;
+  }
+
+  .customers-section .customer-logo-box img,
+  .customers-section img.customer-logo {
+    max-width: 230px !important;
+    height: 120px !important;
+    max-height: 120px !important;
+  }
+
+  .customers-section .customer-description {
+    font-size: 14px;
+  }
+
+  .customers-features {
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .customer-feature {
+    padding: 20px 10px;
+  }
+
+  .customer-feature h4 {
+    font-size: 12px;
+  }
+}
+
+/* ======================================
+   REDUCED MOTION
+====================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .customer-card,
+  .customer-logo,
+  .customer-feature {
+    transition: none !important;
+  }
+
+  .customer-shine {
+    display: none;
+  }
+
+  .customer-card:hover .customer-logo {
+    transform: none;
+  }
+}
